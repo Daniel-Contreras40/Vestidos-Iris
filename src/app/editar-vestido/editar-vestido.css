@@ -1,0 +1,14 @@
+h1 {
+  text-align: center;
+}
+
+input {
+  width: 300px;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 8px 15px;
+  margin-left: 10px;
+}

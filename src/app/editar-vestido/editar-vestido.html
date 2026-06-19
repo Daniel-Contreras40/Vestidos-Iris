@@ -1,0 +1,47 @@
+<h1>Editar Vestido</h1>
+
+<label>ID del vestido</label>
+
+<input
+  type="number"
+  [(ngModel)]="id">
+
+<button
+  (click)="cargarVestido()">
+
+  Buscar
+
+</button>
+
+<br><br>
+
+<label>Nombre</label>
+
+<input
+  type="text"
+  [(ngModel)]="nombre">
+
+<br><br>
+
+<label>Precio</label>
+
+<input
+  type="number"
+  [(ngModel)]="precio">
+
+<br><br>
+
+<label>Talla</label>
+
+<input
+  type="text"
+  [(ngModel)]="talla">
+
+<br><br>
+
+<button
+  (click)="actualizarVestido()">
+
+  Actualizar Vestido
+
+</button>

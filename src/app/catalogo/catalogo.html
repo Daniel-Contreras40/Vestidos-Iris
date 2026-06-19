@@ -1,0 +1,40 @@
+<h1>Catálogo de Vestidos</h1>
+
+<div class="catalogo">
+
+  <div
+    class="card"
+    *ngFor="let vestido of vestidos">
+
+    <img
+      [src]="vestido.imagen"
+      [alt]="vestido.nombre">
+
+    <h3>
+      {{ vestido.nombre }}
+    </h3>
+
+    <p>
+      Precio: ${{ vestido.precio }}
+    </p>
+
+    <p>
+      Talla: {{ vestido.talla }}
+    </p>
+
+    <button routerLink="/detalle">
+      Ver detalles
+    </button>
+
+    <br><br>
+
+    <button
+      (click)="eliminar(vestido.id)">
+
+      Eliminar
+
+    </button>
+
+  </div>
+
+</div>

@@ -1,0 +1,40 @@
+<h1>Solicitud de Diseño Personalizado</h1>
+
+<form>
+
+  <label>Nombre del cliente</label>
+
+  <input
+    type="text"
+    [(ngModel)]="nombre"
+    name="nombre">
+
+  <br><br>
+
+  <label>Tipo de evento</label>
+
+  <input
+    type="text"
+    [(ngModel)]="evento"
+    name="evento">
+
+  <br><br>
+
+  <label>Descripción del diseño</label>
+
+  <textarea
+    [(ngModel)]="descripcion"
+    name="descripcion">
+  </textarea>
+
+  <br><br>
+
+  <button
+    type="button"
+    (click)="enviarSolicitud()">
+
+    Enviar Solicitud
+
+  </button>
+
+</form>

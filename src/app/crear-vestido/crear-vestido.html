@@ -1,0 +1,59 @@
+<h1>Registrar Nuevo Vestido</h1>
+
+<form>
+
+  <label>Nombre del vestido</label>
+
+  <input
+    type="text"
+    [(ngModel)]="nombre"
+    name="nombre">
+
+  <br><br>
+
+  <label>Precio</label>
+
+  <input
+    type="number"
+    [(ngModel)]="precio"
+    name="precio">
+
+  <br><br>
+
+  <label>Talla</label>
+
+  <input
+    type="text"
+    [(ngModel)]="talla"
+    name="talla">
+
+  <br><br>
+
+  <br><br>
+
+    <label>Categoría</label>
+
+    <input
+    type="text"
+    [(ngModel)]="categoria"
+    name="categoria">
+
+    <br><br>
+
+    <label>Descripción</label>
+
+    <textarea
+    [(ngModel)]="descripcion"
+    name="descripcion">
+
+    </textarea>
+
+  <button
+    type="button"
+    (click)="guardarVestido()">
+
+    Guardar Vestido
+
+  </button>
+
+</form>

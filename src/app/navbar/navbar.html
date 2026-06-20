@@ -1,13 +1,27 @@
-<nav>
+<mat-toolbar color="primary">
 
-  <a routerLink="/">Inicio</a>
+  <span>Vestidos Iris</span>
 
-  <a routerLink="/catalogo">Catálogo</a>
+  <span class="espaciador"></span>
 
-  <a routerLink="/crear">Crear Vestido</a>
+  <button mat-button routerLink="/">
+    Inicio
+  </button>
 
-  <a routerLink="/editar">Editar Vestido</a>
+  <button mat-button routerLink="/catalogo">
+    Catálogo
+  </button>
 
-  <a routerLink="/solicitar-diseno">Diseño Personalizado</a>
+  <button mat-button routerLink="/crear">
+    Crear Vestido
+  </button>
 
-</nav>
+  <button mat-button routerLink="/editar">
+    Editar Vestido
+  </button>
+
+  <button mat-button routerLink="/solicitar-diseno">
+    Diseño Personalizado
+  </button>
+
+</mat-toolbar>
